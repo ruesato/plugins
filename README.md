@@ -1,15 +1,32 @@
 # ruesato-plugins
 
-A [Claude Code](https://code.claude.com) plugin marketplace.
+A plugin marketplace for [Claude Code](https://code.claude.com) and [OpenAI Codex](https://developers.openai.com/codex) (Google Antigravity installs plugins directly from each plugin's repository URL).
 
 This repository is an **index only** — it contains no plugin code. Each plugin
 lives in its own repository and is referenced here by a pinned tag.
 
 ## Install
 
-```
+### Claude Code
+
+```text
 /plugin marketplace add ruesato/plugins
 /plugin install lastcall@ruesato-plugins
+```
+
+### OpenAI Codex
+
+```bash
+codex plugin marketplace add ruesato/plugins
+codex plugin add floreo@ruesato-plugins
+```
+
+### Google Antigravity
+
+Antigravity installs directly from each plugin repository (no marketplace index needed):
+
+```bash
+agy plugin install https://github.com/ruesato/agent-skill-floreo.git
 ```
 
 Every repository here is public, so no GitHub account, SSH key, or `gh` login
@@ -34,8 +51,9 @@ for every marketplace and plugin on that machine.
 | Plugin | Version | Source | What it does |
 |---|---|---|---|
 | `lastcall` | v0.9.0 | [ruesato/agent-skills-lastcall](https://github.com/ruesato/agent-skills-lastcall) | Close out an agentic work session: meters tokens, time, and cost from transcripts, summarizes what actually landed, and gates every durable action behind your approval. Optionally reports your 5-hour and 7-day rate-limit windows. Ships `/lastcall` and `/tally`. |
-| `floreo` | v1.3.0 | [ruesato/agent-skill-floreo](https://github.com/ruesato/agent-skill-floreo) | Turn agent-created content into beautiful, self-contained HTML documents optimized for human reading. Ships `/floreo`, `/floreo:draft`, `/floreo:setup`, and `/floreo:unsetup`. |
-| `revue` | v0.2.0 | [ruesato/agent-skill-revue](https://github.com/ruesato/agent-skill-revue) | UX review plugin for designs and running web apps: reads Figma files, screenshots, docs, design systems, and live local web builds, interviews you on what the files leave out, scores UX, and writes a report with visual evidence. Ships `/revue` and `/revue:revue-learn`. |
+| `floreo` | v1.6.0 | [ruesato/agent-skill-floreo](https://github.com/ruesato/agent-skill-floreo) | Turn agent-created content into beautiful, self-contained HTML documents optimized for human reading. Ships `/floreo`, `/floreo:draft`, `/floreo:setup`, and `/floreo:unsetup`. Available for Claude Code, Antigravity, and Codex. |
+| `pilot-light` | v0.2.0 | [ruesato/agent-skill-pilot-light](https://github.com/ruesato/agent-skill-pilot-light) | Authenticated Playwright for concurrent agent sessions with isolated profile seeding and login-wall recovery hooks. |
+| `revue` | v0.2.0 | [ruesato/agent-skill-revue](https://github.com/ruesato/agent-skill-revue) | UX review plugin for designs and running web apps: reads Figma files, screenshots, docs, design systems, and live local web builds, interviews you on what the files leave out, scores UX, and writes a report with visual evidence. Ships `/revue` and `/revue:revue-learn`. Available for Claude Code, Antigravity, and Codex. |
 
 ## Adding a plugin
 
