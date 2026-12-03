@@ -7,11 +7,16 @@ lives in its own repository and is referenced here by a pinned tag.
 
 ## Install
 
+None of these clients has a built-in "install all plugins in a marketplace" flag, so each plugin is installed by name (or repo URL in Antigravity). Run all lines below to install everything available for your client, or pick individual plugins.
+
 ### Claude Code
 
 ```text
 /plugin marketplace add ruesato/plugins
 /plugin install lastcall@ruesato-plugins
+/plugin install floreo@ruesato-plugins
+/plugin install pilot-light@ruesato-plugins
+/plugin install revue@ruesato-plugins
 ```
 
 ### OpenAI Codex
@@ -19,6 +24,7 @@ lives in its own repository and is referenced here by a pinned tag.
 ```bash
 codex plugin marketplace add ruesato/plugins
 codex plugin add floreo@ruesato-plugins
+codex plugin add revue@ruesato-plugins
 ```
 
 ### Google Antigravity
@@ -27,6 +33,14 @@ Antigravity installs directly from each plugin repository (no marketplace index 
 
 ```bash
 agy plugin install https://github.com/ruesato/agent-skill-floreo.git
+agy plugin install https://github.com/ruesato/agent-skill-revue.git
+```
+
+Or clone directly into your global Antigravity plugins folder (works in the Antigravity app and IDE without the CLI):
+
+```bash
+git clone https://github.com/ruesato/agent-skill-floreo.git ~/.gemini/config/plugins/floreo
+git clone https://github.com/ruesato/agent-skill-revue.git ~/.gemini/config/plugins/revue
 ```
 
 Every repository here is public, so no GitHub account, SSH key, or `gh` login
