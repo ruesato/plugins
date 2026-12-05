@@ -22,10 +22,10 @@
       "source": {
         "source": "url",
         "url": "https://github.com/ruesato/agent-skill-floreo.git",
-        "ref": "v1.7.0"
+        "ref": "v1.7.1"
       },
       "description": "Turn agent-created content into beautiful, self-contained HTML documents optimized for human reading. Invoke whenever an agent produces reports, plans, analyses, research briefs, session summaries, or other reading artifacts. Ships /floreo, /floreo:draft, /floreo:setup, and /floreo:unsetup.",
-      "version": "1.7.0",
+      "version": "1.7.1",
       "author": {
         "name": "Ryan Uesato"
       }
